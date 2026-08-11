@@ -11,7 +11,7 @@
 
 ---
 
-Berlin. Twenty years across marketing, go-to-market and growth for B2B and B2C.
+Madrid. Twenty years across marketing, go-to-market and growth for B2B and B2C.
 
 I turn GTM strategy into working software (AI agents, dashboards, full-stack apps) and then operate it in production. Not a consultant. An operator.
 
