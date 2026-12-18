@@ -1,5 +1,5 @@
 <h1 align="center">Wojciech Łuszczyński</h1>
-<p align="center"><b>AI-native revenue operator · GTM architect</b></p>
+<p align="center"><b>AI-native revenue operator</b></p>
 <p align="center">I build revenue systems. Then I run them.</p>
 
 <p align="center">
